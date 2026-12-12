@@ -1,0 +1,10 @@
+{
+  "title": "Certified OPE-ratio bounds in a mixed three-dimensional O(2) bootstrap system: replay companion",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [{"name": "Strinz, Will", "orcid": "0009-0007-7682-8284"}],
+  "description": "Two-stage replay for the conditional bound 1.4 &lt; |r| &lt; 2.2 in a mixed three-dimensional O(2) bootstrap system. Does not exclude the experimental helium exponent. The software license is MIT; first-party numerical evidence and documentation are CC BY 4.0. See LICENSING.md for file scope.",
+  "keywords": ["conformal bootstrap", "O(2)", "interval arithmetic", "OPE coefficients"]
+}

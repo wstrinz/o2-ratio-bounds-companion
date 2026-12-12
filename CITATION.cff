@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific Zenodo record when it is available."
+title: "Certified OPE-ratio bounds in a mixed three-dimensional O(2) bootstrap system: replay companion"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Strinz
+    given-names: Will
+    orcid: "https://orcid.org/0009-0007-7682-8284"
+repository-code: "https://github.com/wstrinz/o2-ratio-bounds-companion"
+abstract: "Two-stage replay for conditional OPE-ratio bounds. Replay code is MIT; first-party numerical evidence and companion documentation are CC BY 4.0. See LICENSING.md."
